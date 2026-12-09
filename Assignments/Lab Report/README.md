@@ -3,6 +3,10 @@
 A self-contained set of hands-on notebooks for learning machine learning, originally developed by
 **Mrinmoy Biswas Akash** for an ML lab course and now adapted for independent, self-paced study.
 
+## CSE432 Consolidated Deliverables
+- **Merged & Executed Notebook:** [CSE432_All_11_Labs_Merged.ipynb](CSE432_All_11_Labs_Merged.ipynb) — All 11 labs merged and executed end-to-end on Google Colab T4 GPU (`252 / 252` code cells executed, `184` cells with outputs, `40` plots, `0` errors).
+- **Final Consolidated Lab Report:** [CSE432_Final_Lab_Report_0432320005101071_Md_Fahad_Rahman.pdf](CSE432_Final_Lab_Report_0432320005101071_Md_Fahad_Rahman.pdf) — 4-page UITS report with dedicated cover page, 1-inch margins, and executed results across Labs 01–11.
+
 Each notebook is self-contained: run it top to bottom, upload the small dataset when prompted, and
 follow along. Every notebook ends with a **Practice Problems** section — try these on your own
 before checking the internet for the "right" answer, since most of them don't have a single correct

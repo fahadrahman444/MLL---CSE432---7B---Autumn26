@@ -5,11 +5,14 @@ Welcome to the official repository for **CSE432 - Machine Learning Lab**, Sectio
 ## 📌 Repository Structure
 
 ```text
-├── 📂 Labs/                  # Weekly lab notebooks and practice tasks
-│   └── Lab-01/               # Data Visualization with matplotlib and seaborn
-├── 📂 Assignments/           # Course assignments and Complex Engineering Problem
-│   └── Complex_Engineering_Problem/
-├── 📂 Projects/              # ML project code, notebooks, and processed datasets
-│   └── Crop_Yield_ML/        # Bangladesh Crop Yield Prediction (ML & Panel LSTM)
-└── README.md                 # Course overview & repository structure
+├── 📂 Labs/                             # Weekly lab notebooks and practice tasks
+│   └── Lab-01/                          # Data Visualization with matplotlib and seaborn
+├── 📂 Assignments/                      # Course assignments, Lab Report (01–11), and CEP
+│   ├── Complex_Engineering_Problem/     # Customer Churn Prediction (PDF + Markdown solution)
+│   └── Lab Report/                      # Labs 01–11, merged executed notebook, and Final PDF Report
+├── 📂 Projects/                         # ML project code, notebooks, and processed datasets
+│   └── Crop_Yield_ML/                   # Bangladesh Crop Yield Prediction (ML & Panel LSTM)
+│       ├── data/                        # FAOSTAT & 15-year regional weather-crop CSVs
+│       └── docs/                        # workflow.md, methodology.md, data_dictionary.md, viva_qa.md
+└── README.md                            # Course overview & repository structure
 ```
